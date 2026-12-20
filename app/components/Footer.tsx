@@ -273,6 +273,30 @@ export default function Footer() {
             © 2026 KC Dental Care. All Rights Reserved.
           </p>
 
+          {/* LEGAL LINKS */}
+          <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+            <Link
+              href="/privacy-policy"
+              className="text-xs text-slate-400 transition-colors hover:text-[#80B9B2]"
+            >
+              Privacy Policy
+            </Link>
+
+            <Link
+              href="/terms-and-conditions"
+              className="text-xs text-slate-400 transition-colors hover:text-[#80B9B2]"
+            >
+              Terms & Conditions
+            </Link>
+
+            <Link
+              href="/disclaimer"
+              className="text-xs text-slate-400 transition-colors hover:text-[#80B9B2]"
+            >
+              Disclaimer
+            </Link>
+          </div>
+
           <p className="text-xs text-slate-400">
             Caring for Your Smile, One Visit at a Time.
           </p>

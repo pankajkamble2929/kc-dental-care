@@ -1,0 +1,22 @@
+# KC Dental Care
+
+> Dental clinic in Taloja Phase 1, Panvel, Maharashtra, India.
+
+## About
+KC Dental Care provides dental care and treatment services under the guidance of Dr. Komal Chaware.
+
+## Services
+- General Dentistry
+- Preventive Dentistry
+- Cosmetic Dentistry
+- Orthodontic Treatment
+- Oral Surgery
+
+## Contact
+- Clinic: KC Dental Care
+- Dentist: Dr. Komal Chaware
+- Phone: +91 93265 72053
+- Address: Shop No. 4, Plot 48, Mahir Corner, Taloja Phase 1 Road, Opposite Parsik Bank, Sector 11, Taloja Panchanand, Panvel, Maharashtra 410208.
+
+## Website
+https://kc-dental-care.vercel.app/
